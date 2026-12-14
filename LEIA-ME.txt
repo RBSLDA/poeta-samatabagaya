@@ -1,0 +1,21 @@
+PORTAL POETA SAMATABAGAYA — PROJECTO TERMUX
+
+1. Coloque este ZIP na pasta Download do telemóvel.
+2. Abra o Termux e execute:
+   termux-setup-storage
+   pkg update -y
+   pkg install python unzip -y
+
+3. Depois execute:
+   cd ~/storage/downloads
+   unzip -o poeta_samatabagaya_termux.zip -d ~/poeta-samatabagaya
+   cd ~/poeta-samatabagaya/poeta-samatabagaya
+   python -m http.server 8080
+
+4. Abra o navegador e visite:
+   http://127.0.0.1:8080
+
+Para parar o servidor: volte ao Termux e prima CTRL+C.
+
+Este servidor serve para testar o site no telemóvel. Para o publicar na
+Internet e ficar acessível a outras pessoas, será necessário alojamento web.
